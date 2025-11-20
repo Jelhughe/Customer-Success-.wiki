@@ -14,7 +14,7 @@ Our goal is to ensure a consistent understanding across all levels, from high-le
 
 Navigate through this page to explore the definitions, formulas, and data sources for each metric, ensuring everyone speaks the same language when it comes to measuring our customer success.
 
-Data Source: BM_CS_AOV_FY24_BASE (DSX_DLJLCA_STG.BM_CS_AOV_FY24_BASE) (DSX_DLJLCA_STG)
+Data Source: DSX_DLJLCA_STG.BM_CS_AOV_FY24_BASE
 
 **Metrics and Calculations**
 
