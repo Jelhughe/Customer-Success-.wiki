@@ -19,6 +19,10 @@ Data Source: DSX_DLJLCA_STG.BM_CS_AOV_FY24_BASE  **@Bryan can you validate this 
 **Metrics and Calculations**
 
 * $ ARR in Low Risk
+Definition-
+
+Technical calc - 
+
 * Customer Count
 * Enrolled Count
 * Low Risk $
